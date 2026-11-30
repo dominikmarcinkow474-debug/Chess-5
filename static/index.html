@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>Chess Best Move</title>
+  <link rel="stylesheet" href="/static/style.css?v=4">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>CHESS BEST MOVE</h1>
+    <p>WÄHLE DEINEN SPIELMODUS</p>
+    <div class="mode-switch" role="group" aria-label="Spielmodus">
+      <button id="training-mode" class="mode-button active" type="button">Human Training</button>
+      <button id="stockfish-mode" class="mode-button" type="button">Stockfish Analysis</button>
+    </div>
+    <p id="mode-description" class="mode-description">
+      Spiele selbst und trainiere deine Entscheidungen – ohne Engine-Zugvorschläge.
+    </p>
+  </header>
+
+  <main>
+    <section class="game-panel">
+      <h2>SPIELBRETT</h2>
+      <div id="turn">WEISS AM ZUG</div>
+      <div id="board" aria-label="Interaktives Schachbrett"></div>
+      <div class="board-controls">
+        <button id="flip" type="button">BRETT DREHEN</button>
+        <button id="undo" type="button">ZUG ZURÜCK</button>
+        <button id="reset" type="button">NEUES SPIEL</button>
+      </div>
+    </section>
+
+    <section class="analysis-panel" id="analysis-panel">
+      <h2>STOCKFISH ANALYSE</h2>
+      <button id="analyze" class="main-button" type="button">BESTEN ZUG FINDEN</button>
+      <button id="play-best" class="play-button" type="button" disabled>BESTEN ZUG SPIELEN</button>
+      <div id="result" hidden aria-live="polite"></div>
+    </section>
+
+    <section class="history-panel">
+      <h2>ZUGVERLAUF</h2>
+      <div id="history">Noch keine Züge.</div>
+    </section>
+  </main>
+
+  <div id="ad-overlay" class="ad-overlay" hidden>
+    <div class="ad-window" role="dialog" aria-modal="true" aria-labelledby="ad-title">
+      <span class="ad-label">ANZEIGE / TESTPLATZHALTER</span>
+      <h2 id="ad-title">Werbeplatz</h2>
+      <p>Hier kannst du später einen echten Werbeanbieter integrieren. Dies ist noch keine bezahlte Werbeanzeige.</p>
+      <button id="close-ad" class="main-button" type="button">WEITER ZUM SPIEL</button>
+    </div>
+  </div>
+
+  <footer>CHESS BEST MOVE</footer>
+  <script src="/static/app.js?v=4"></script>
+</body>
+</html>
